@@ -31,6 +31,41 @@
   var TERMS_VERSION = 'v1.0-2026-11-29';
   var CONTACT = 'german@bajioinvest.com';
 
+  // Page language (es, en, de, ja). The /en/, /de/ and /ja/ pages are built
+  // from the Spanish page and load this same file, so the user messages live here.
+  var LANG = (document.documentElement.lang || 'es').slice(0, 2).toLowerCase();
+  var I18N = {
+    es: { subj: 'Solicitud: ', lib: ' (Biblioteca BAJÍO-OCCIDENTE 2030)', byMail: 'Solicítelo por correo',
+          noLoad: 'No se pudo cargar el inicio de sesión.', noLogin: 'No se pudo iniciar sesión',
+          need: 'Nombre, institución y aceptación de términos son necesarios.', saving: 'Guardando…',
+          noSave: 'No se pudo guardar el registro', session: 'Sesión: ',
+          doneCom: 'Gracias. Registramos su solicitud de licencia comercial y le escribiremos a ',
+          done1: 'Registro guardado. Le enviaremos el documento a ', done2: ' en un plazo de 2 días hábiles.',
+          edPick: null },
+    en: { subj: 'Request: ', lib: ' (BAJÍO-OCCIDENTE 2030 Library)', byMail: 'Request it by email',
+          noLoad: 'Sign-in could not be loaded.', noLogin: 'Sign-in failed',
+          need: 'Name, institution and acceptance of the terms are required.', saving: 'Saving…',
+          noSave: 'The registration could not be saved', session: 'Signed in: ',
+          doneCom: 'Thank you. We have recorded your commercial licence request and will write to ',
+          done1: 'Registration saved. We will send the document to ', done2: ' within 2 business days.',
+          edPick: 'English' },
+    de: { subj: 'Anfrage: ', lib: ' (Bibliothek BAJÍO-OCCIDENTE 2030)', byMail: 'Per E-Mail anfragen',
+          noLoad: 'Die Anmeldung konnte nicht geladen werden.', noLogin: 'Anmeldung fehlgeschlagen',
+          need: 'Name, Institution und die Annahme der Bedingungen sind erforderlich.', saving: 'Wird gespeichert…',
+          noSave: 'Die Registrierung konnte nicht gespeichert werden', session: 'Angemeldet: ',
+          doneCom: 'Vielen Dank. Wir haben Ihre Anfrage für eine kommerzielle Lizenz erfasst und schreiben Ihnen an ',
+          done1: 'Registrierung gespeichert. Wir senden das Dokument innerhalb von 2 Werktagen an ', done2: '.',
+          edPick: 'Deutsch' },
+    ja: { subj: '資料請求：', lib: '（BAJÍO-OCCIDENTE 2030 ライブラリー）', byMail: 'メールで請求する',
+          noLoad: 'ログイン機能を読み込めませんでした。', noLogin: 'ログインできませんでした',
+          need: '氏名、所属機関、利用規約への同意が必要です。', saving: '保存しています…',
+          noSave: '登録を保存できませんでした', session: 'ログイン中：',
+          doneCom: 'ありがとうございます。商用ライセンスのお問い合わせを受け付けました。ご連絡先：',
+          done1: '登録が完了しました。2営業日以内に資料を次のアドレスへお送りします：', done2: '',
+          edPick: '日本語' }
+  };
+  var T = I18N[LANG] || I18N.es;
+
   var gate = document.getElementById('gate');
   var stepIn = document.getElementById('g-step-in');
   var stepForm = document.getElementById('g-step-form');
@@ -50,12 +85,11 @@
 
   function mailFallback() {
     return 'mailto:' + CONTACT + '?subject=' +
-      encodeURIComponent('Solicitud: ' + (current ? current.title : 'documento') +
-        ' (Biblioteca BAJÍO-OCCIDENTE 2030)');
+      encodeURIComponent(T.subj + (current ? current.title : '') + T.lib);
   }
 
   function fail(text) {
-    msg.innerHTML = text + ' <a href="' + mailFallback() + '">Solicítelo por correo</a>.';
+    msg.innerHTML = text + ' <a href="' + mailFallback() + '">' + T.byMail + '</a>.';
   }
 
   function open(btn) {
@@ -65,6 +99,8 @@
     var sel = document.getElementById('g-ed');
     sel.innerHTML = '';
     eds.forEach(function (ed) { var o = document.createElement('option'); o.textContent = ed; o.value = ed; sel.appendChild(o); });
+    // Preselect the edition in the page language when the study has one.
+    if (T.edPick) { for (var i = 0; i < eds.length; i++) { if (eds[i].indexOf(T.edPick) !== -1) { sel.selectedIndex = i; break; } } }
     document.getElementById('g-ed-wrap').hidden = eds.length < 2;
     document.getElementById('gate-doc').textContent = current.title;
     var user = ready && firebase.auth().currentUser;
@@ -80,18 +116,18 @@
   }
 
   function fillForm(user) {
-    document.getElementById('g-who').textContent = 'Sesión: ' + (user.email || '');
+    document.getElementById('g-who').textContent = T.session + (user.email || '');
     var name = document.getElementById('g-name');
     if (!name.value && user.displayName) name.value = user.displayName;
   }
 
   function signIn() {
-    if (!ready) { fail('No se pudo cargar el inicio de sesión.'); return; }
+    if (!ready) { fail(T.noLoad); return; }
     firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider())
       .then(function (r) { fillForm(r.user); show(stepForm); })
       .catch(function (e) {
         // Show the full provider error: it is often the full diagnosis.
-        fail('No se pudo iniciar sesión (' + (e.code || e.message) + ').');
+        fail(T.noLogin + ' (' + (e.code || e.message) + ').');
       });
   }
 
@@ -102,17 +138,17 @@
     var user = firebase.auth().currentUser;
     if (!user) { show(stepIn); return; }
     if (!val('g-name') || !val('g-company') || !document.getElementById('g-terms').checked) {
-      msg.textContent = 'Nombre, institución y aceptación de términos son necesarios.';
+      msg.textContent = T.need;
       return;
     }
     var use = val('g-use');
     var news = document.getElementById('g-news').checked ? 'si' : 'no';
     // One string in `interest`, because the rule allows no new keys.
     var interest = ['doc:' + current.id, 'ed:' + val('g-ed'), 'uso:' + use, 'novedades:' + news,
-      'terminos:' + TERMS_VERSION].join(' | ');
+      'terminos:' + TERMS_VERSION, 'lang:' + LANG].join(' | ');
     var now = firebase.firestore.FieldValue.serverTimestamp();
     document.getElementById('g-save').disabled = true;
-    msg.textContent = 'Guardando…';
+    msg.textContent = T.saving;
     firebase.firestore().collection('leads').doc(user.uid).set({
       uid: user.uid,
       email: user.email || '',
@@ -128,7 +164,7 @@
       if (window.va) window.va('event', { name: 'biblioteca_registro', doc: current.id, uso: use });
       return download(use);
     }).catch(function (e) {
-      fail('No se pudo guardar el registro (' + (e.code || e.message) + ').');
+      fail(T.noSave + ' (' + (e.code || e.message) + ').');
     }).then(function () {
       document.getElementById('g-save').disabled = false;
     });
@@ -138,8 +174,8 @@
     var email = firebase.auth().currentUser.email;
     var done = document.getElementById('g-done-msg');
     done.textContent = use === 'comercial'
-      ? 'Gracias. Registramos su solicitud de licencia comercial y le escribiremos a ' + email + '.'
-      : 'Registro guardado. Le enviaremos el documento a ' + email + ' en un plazo de 2 días hábiles.';
+      ? T.doneCom + email + (LANG === 'ja' ? '' : '.')
+      : T.done1 + email + T.done2;
     show(stepDone);
     return Promise.resolve();
   }

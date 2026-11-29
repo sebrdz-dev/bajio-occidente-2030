@@ -71,3 +71,7 @@ Los cambios con contenido financiero, legal o institucional (por ejemplo, compro
 ## Si algo sale mal
 
 Si un cambio publicado rompe el sitio, la persona administradora puede volver a la versión anterior en **Vercel → Deployments → versión anterior → Promote to Production** (inmediato), o revertir el pull request en GitHub con el botón **Revert**.
+
+## Versiones en otros idiomas
+
+La portada, la biblioteca y los términos también existen en inglés (`/en/`), alemán (`/de/`) y japonés (`/ja/`). Esas páginas **se generan** a partir del español: no las edite a mano. Después de cambiar una de esas páginas en español, siga los pasos de `tools/i18n/LEEME.md`, o pida a Claude Code: *«actualiza las versiones en inglés, alemán y japonés»*.
