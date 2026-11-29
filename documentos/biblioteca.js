@@ -44,28 +44,28 @@
           need: 'Nombre, institución y aceptación de términos son necesarios.', saving: 'Guardando…',
           noSave: 'No se pudo guardar el registro', session: 'Sesión: ',
           doneCom: 'Gracias. Registramos su solicitud de licencia comercial y le escribiremos a ',
-          done1: 'Registro guardado. Le enviaremos el documento a ', done2: ' en un plazo de 2 días hábiles.',
+          done1: 'Registro guardado. Le enviaremos un enlace de descarga a ', done2: '. Suele llegar en unos minutos; si no, en un plazo de 2 días hábiles. El enlace vale 7 días.',
           edPick: null },
     en: { subj: 'Request: ', lib: ' (BAJÍO-OCCIDENTE 2030 Library)', byMail: 'Request it by email',
           noLoad: 'Sign-in could not be loaded.', noLogin: 'Sign-in failed',
           need: 'Name, institution and acceptance of the terms are required.', saving: 'Saving…',
           noSave: 'The registration could not be saved', session: 'Signed in: ',
           doneCom: 'Thank you. We have recorded your commercial licence request and will write to ',
-          done1: 'Registration saved. We will send the document to ', done2: ' within 2 business days.',
+          done1: 'Registration saved. We will email a download link to ', done2: '. It usually arrives within minutes, or else within 2 business days. The link is valid for 7 days.',
           edPick: 'English' },
     de: { subj: 'Anfrage: ', lib: ' (Bibliothek BAJÍO-OCCIDENTE 2030)', byMail: 'Per E-Mail anfragen',
           noLoad: 'Die Anmeldung konnte nicht geladen werden.', noLogin: 'Anmeldung fehlgeschlagen',
           need: 'Name, Institution und die Annahme der Bedingungen sind erforderlich.', saving: 'Wird gespeichert…',
           noSave: 'Die Registrierung konnte nicht gespeichert werden', session: 'Angemeldet: ',
           doneCom: 'Vielen Dank. Wir haben Ihre Anfrage für eine kommerzielle Lizenz erfasst und schreiben Ihnen an ',
-          done1: 'Registrierung gespeichert. Wir senden das Dokument innerhalb von 2 Werktagen an ', done2: '.',
+          done1: 'Registrierung gespeichert. Wir senden einen Download-Link an ', done2: '. Er kommt meist in wenigen Minuten, sonst innerhalb von 2 Werktagen. Der Link gilt 7 Tage.',
           edPick: 'Deutsch' },
     ja: { subj: '資料請求：', lib: '（BAJÍO-OCCIDENTE 2030 ライブラリー）', byMail: 'メールで請求する',
           noLoad: 'ログイン機能を読み込めませんでした。', noLogin: 'ログインできませんでした',
           need: '氏名、所属機関、利用規約への同意が必要です。', saving: '保存しています…',
           noSave: '登録を保存できませんでした', session: 'ログイン中：',
           doneCom: 'ありがとうございます。商用ライセンスのお問い合わせを受け付けました。ご連絡先：',
-          done1: '登録が完了しました。2営業日以内に資料を次のアドレスへお送りします：', done2: '',
+          done1: '登録が完了しました。ダウンロード用リンクを次のアドレスへお送りします：', done2: '。通常は数分以内、遅くとも2営業日以内に届きます。リンクの有効期間は7日間です。',
           edPick: '日本語' }
   };
   var T = I18N[LANG] || I18N.es;
@@ -98,11 +98,14 @@
 
   function open(btn) {
     current = { id: btn.getAttribute('data-doc'), title: btn.getAttribute('data-title'), button: btn };
-    var eds = [];
+    var eds = [], keys = [];
     try { eds = JSON.parse(btn.getAttribute('data-ed') || '[]'); } catch (e) { eds = []; }
+    // Stable edition keys (es, de, es-resumen…): the same on every language
+    // page, so BI-MAP can find the PDF. The label stays for the visitor.
+    try { keys = JSON.parse(btn.getAttribute('data-ed-key') || '[]'); } catch (e) { keys = []; }
     var sel = document.getElementById('g-ed');
     sel.innerHTML = '';
-    eds.forEach(function (ed) { var o = document.createElement('option'); o.textContent = ed; o.value = ed; sel.appendChild(o); });
+    eds.forEach(function (ed, i) { var o = document.createElement('option'); o.textContent = ed; o.value = ed; if (keys.length === eds.length) o.setAttribute('data-key', keys[i]); sel.appendChild(o); });
     // Preselect the edition in the page language when the study has one.
     if (T.edPick) { for (var i = 0; i < eds.length; i++) { if (eds[i].indexOf(T.edPick) !== -1) { sel.selectedIndex = i; break; } } }
     document.getElementById('g-ed-wrap').hidden = eds.length < 2;
@@ -189,7 +192,7 @@
       name: val('g-name').slice(0, 120),
       company: val('g-company').slice(0, 160),
       doc: current.id,
-      edition: val('g-ed').slice(0, 80),
+      edition: edKey().slice(0, 80),
       use: use === 'comercial' ? 'comercial' : 'no_comercial',
       news: news === 'si',
       terms: TERMS_VERSION,
@@ -230,6 +233,13 @@
       updatedAt: now
       }, { merge: true }).then(function () { return 'lead'; });
     }
+  }
+
+  // The stable key of the chosen edition; the label when the page has no key.
+  function edKey() {
+    var sel = document.getElementById('g-ed');
+    var o = sel.options[sel.selectedIndex];
+    return (o && o.getAttribute('data-key')) || val('g-ed');
   }
 
   function download(use) {
