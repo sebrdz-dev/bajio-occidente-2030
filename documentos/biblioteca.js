@@ -9,7 +9,11 @@
  *     uid, email, name, company, jobTitle, phone, address, interest,
  *     consent, source, createdAt, updatedAt.
  *   - A new lead sends an email to BV (leads-trigger). Admins see the list
- *     in BI-MAP leads.html. No rule change is necessary for this step.
+ *     in BI-MAP leads.html.
+ *   - Since BI-MAP PR 516: each request is ALSO its own document in
+ *     libraryRequests/{auto id} (create only). Each document starts one
+ *     email at once. If that write is refused (rules not yet published),
+ *     the page falls back to leads/{uid} as before, so no request is lost.
  *
  * Delivery of the PDF (delivery type A, decided 2026-11-28):
  *   BV sends the file by email after the lead notification arrives.
@@ -176,7 +180,44 @@
     var now = firebase.firestore.FieldValue.serverTimestamp();
     document.getElementById('g-save').disabled = true;
     msg.textContent = T.saving;
-    firebase.firestore().collection('leads').doc(user.uid).set({
+    var db = firebase.firestore();
+    // 1. One document per request: one email per request, with no delay.
+    //    The keys must match the BI-MAP rule for libraryRequests exactly.
+    var req = {
+      uid: user.uid,
+      email: user.email || '',
+      name: val('g-name').slice(0, 120),
+      company: val('g-company').slice(0, 160),
+      doc: current.id,
+      edition: val('g-ed').slice(0, 80),
+      use: use === 'comercial' ? 'comercial' : 'no_comercial',
+      news: news === 'si',
+      terms: TERMS_VERSION,
+      lang: LANG,
+      source: SOURCE,
+      consent: true,
+      createdAt: now
+    };
+    if (val('g-title')) req.jobTitle = val('g-title').slice(0, 120);
+    db.collection('libraryRequests').add(req).then(function () {
+      return 'request';
+    }, function (e) {
+      // 2. Fallback: the old single record. Only when the server refuses the
+      //    new collection; any other error goes to the visitor.
+      if (e && e.code !== 'permission-denied') throw e;
+      return saveLead();
+    }).then(function (how) {
+      writeHistory(user.uid, [thisReq].concat(history));
+      if (window.va) window.va('event', { name: 'biblioteca_registro', doc: current.id, uso: use, via: how });
+      return download(use);
+    }).catch(function (e) {
+      fail(T.noSave + ' (' + (e.code || e.message) + ').');
+    }).then(function () {
+      document.getElementById('g-save').disabled = false;
+    });
+
+    function saveLead() {
+      return db.collection('leads').doc(user.uid).set({
       uid: user.uid,
       email: user.email || '',
       name: val('g-name'),
@@ -187,15 +228,8 @@
       source: SOURCE,
       createdAt: now,
       updatedAt: now
-    }, { merge: true }).then(function () {
-      writeHistory(user.uid, [thisReq].concat(history));
-      if (window.va) window.va('event', { name: 'biblioteca_registro', doc: current.id, uso: use });
-      return download(use);
-    }).catch(function (e) {
-      fail(T.noSave + ' (' + (e.code || e.message) + ').');
-    }).then(function () {
-      document.getElementById('g-save').disabled = false;
-    });
+      }, { merge: true }).then(function () { return 'lead'; });
+    }
   }
 
   function download(use) {
