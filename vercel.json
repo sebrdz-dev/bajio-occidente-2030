@@ -2,12 +2,7 @@
   "redirects": [
     {
       "source": "/estudios",
-      "destination": "/documentos/",
-      "permanent": false
-    },
-    {
-      "source": "/estudios/",
-      "destination": "/documentos/",
+      "destination": "/estudios/",
       "permanent": false
     },
     {
