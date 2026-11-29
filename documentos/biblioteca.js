@@ -28,7 +28,7 @@
     appId: '1:719215843866:web:cb8134115173b119174fa3'
   };
   var SOURCE = 'bajio-occidente';
-  var TERMS_VERSION = 'v0.1-2026-11-28';
+  var TERMS_VERSION = 'v1.0-2026-11-29';
   var CONTACT = 'german@bajioinvest.com';
 
   var gate = document.getElementById('gate');
