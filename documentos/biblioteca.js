@@ -133,6 +133,19 @@
 
   function val(id) { return (document.getElementById(id).value || '').trim(); }
 
+  // Studies this browser already requested for this account, newest first.
+  // Storage can be blocked (private mode); then only the current request is sent.
+  function historyKey(uid) { return 'bv-biblioteca-solicitudes:' + uid; }
+  function readHistory(uid) {
+    try {
+      var v = JSON.parse(window.localStorage.getItem(historyKey(uid)) || '[]');
+      return Array.isArray(v) ? v.filter(function (x) { return typeof x === 'string'; }) : [];
+    } catch (e) { return []; }
+  }
+  function writeHistory(uid, list) {
+    try { window.localStorage.setItem(historyKey(uid), JSON.stringify(list.slice(0, 20))); } catch (e) { /* storage blocked */ }
+  }
+
   function register(ev) {
     ev.preventDefault();
     var user = firebase.auth().currentUser;
@@ -144,8 +157,22 @@
     var use = val('g-use');
     var news = document.getElementById('g-news').checked ? 'si' : 'no';
     // One string in `interest`, because the rule allows no new keys.
-    var interest = ['doc:' + current.id, 'ed:' + val('g-ed'), 'uso:' + use, 'novedades:' + news,
-      'terminos:' + TERMS_VERSION, 'lang:' + LANG].join(' | ');
+    // Each person has ONE record (leads/{uid}) and a new request replaces it.
+    // The BI-MAP notifier emails a repeat request only from its hourly check,
+    // so two requests in the same hour used to leave only the last one.
+    // "previas:" carries the studies this browser already requested, so every
+    // email lists all of them. The rule caps `interest` at 500 characters.
+    var thisReq = current.id + (val('g-ed') ? ' (' + val('g-ed') + ')' : '');
+    var history = readHistory(user.uid).filter(function (h) { return h !== thisReq; });
+    var base = ['doc:' + current.id, 'ed:' + val('g-ed'), 'uso:' + use, 'novedades:' + news,
+      'terminos:' + TERMS_VERSION, 'lang:' + LANG];
+    var previas = history.slice();
+    var interest = base.join(' | ');
+    while (previas.length) {
+      var withPrev = base.concat(['previas:' + previas.join(', ')]).join(' | ');
+      if (withPrev.length <= 500) { interest = withPrev; break; }
+      previas.pop();
+    }
     var now = firebase.firestore.FieldValue.serverTimestamp();
     document.getElementById('g-save').disabled = true;
     msg.textContent = T.saving;
@@ -161,6 +188,7 @@
       createdAt: now,
       updatedAt: now
     }, { merge: true }).then(function () {
+      writeHistory(user.uid, [thisReq].concat(history));
       if (window.va) window.va('event', { name: 'biblioteca_registro', doc: current.id, uso: use });
       return download(use);
     }).catch(function (e) {
