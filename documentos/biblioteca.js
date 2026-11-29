@@ -144,6 +144,19 @@
     return Promise.resolve();
   }
 
+  // Short links (/estudios/<name>) redirect to ?solicitar=<docId>. Open the
+  // request form for that study, so a QR code leads straight to the form.
+  function openFromLink() {
+    var id = new URLSearchParams(window.location.search).get('solicitar');
+    if (!id) return;
+    var btn = document.querySelector('.doc-btn[data-doc="' + id.replace(/[^a-z0-9-]/g, '') + '"]');
+    if (!btn) return;
+    var card = document.getElementById(btn.getAttribute('data-doc'));
+    if (card) card.scrollIntoView({ block: 'center' });
+    if (window.va) window.va('event', { name: 'biblioteca_enlace_corto', doc: btn.getAttribute('data-doc') });
+    open(btn);
+  }
+
   document.querySelectorAll('.doc-btn').forEach(function (b) {
     b.addEventListener('click', function () { open(b); });
   });
@@ -154,4 +167,5 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && gate.classList.contains('open')) close();
   });
+  openFromLink();
 })();

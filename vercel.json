@@ -1,0 +1,64 @@
+{
+  "redirects": [
+    {
+      "source": "/estudios",
+      "destination": "/documentos/",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/",
+      "destination": "/documentos/",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/energia",
+      "destination": "/documentos/?solicitar=energia-red#energia-red",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/energia/",
+      "destination": "/documentos/?solicitar=energia-red#energia-red",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/energia-limpia",
+      "destination": "/documentos/?solicitar=meta-energia-limpia#meta-energia-limpia",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/energia-limpia/",
+      "destination": "/documentos/?solicitar=meta-energia-limpia#meta-energia-limpia",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/continuidad",
+      "destination": "/documentos/?solicitar=continuidad#continuidad",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/continuidad/",
+      "destination": "/documentos/?solicitar=continuidad#continuidad",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/alemanas",
+      "destination": "/documentos/?solicitar=empresas-alemanas#empresas-alemanas",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/alemanas/",
+      "destination": "/documentos/?solicitar=empresas-alemanas#empresas-alemanas",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/china",
+      "destination": "/documentos/?solicitar=cooperacion-china#cooperacion-china",
+      "permanent": false
+    },
+    {
+      "source": "/estudios/china/",
+      "destination": "/documentos/?solicitar=cooperacion-china#cooperacion-china",
+      "permanent": false
+    }
+  ]
+}
