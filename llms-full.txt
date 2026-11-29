@@ -1,0 +1,157 @@
+# BAJÍO-OCCIDENTE 2030
+
+> Regional initiative of Bajío Ventures (Guanajuato, Mexico) on energy, industry, talent and international cooperation in Aguascalientes, Guanajuato, Jalisco and Querétaro, with a forum in Guanajuato on 3 December 2026 and an open library of studies.
+
+Languages: Spanish (source) at https://bajio-occidente.com/, English at https://bajio-occidente.com/en/, German at https://bajio-occidente.com/de/, Japanese at https://bajio-occidente.com/ja/. If a translation differs, the Spanish version prevails.
+
+How to use this content:
+- The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, https://bajio-occidente.com/documentos/
+- Full documents are free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/ (one request per study).
+- Commercial use, full datasets, updated data or API access: contact@bajioinvest.com. Terms: https://bajio-occidente.com/documentos/terminos/
+- Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
+
+## Studies (open extracts)
+
+### Energy in the Bajío-Occidente: the constraint is the grid
+
+- Spanish title: Energía en el Bajío-Occidente: la restricción es la red
+- Type: Report · 10 pages
+- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-060
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Energy chapter of the BAJÍO-OCCIDENTE 2030 Overview for Aguascalientes, Guanajuato, Jalisco and Querétaro.
+
+- The region has power generation; it lacks the grid to carry it to where industry is growing.
+- Public data point to the same thing in all four states: the transmission and distribution grid does not reach growing industrial areas in time.
+- The report supports this conclusion with six findings, each with its source.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### The Bajío-Occidente and the 38 % clean energy target
+
+- Spanish title: El Bajío-Occidente frente a la meta de 38 % de energía limpia
+- Type: Presentation · 13 slides · for government
+- Details: Bajío Ventures · BI-MAP and Intuition Energies · v1.7 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-062
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Where Aguascalientes, Guanajuato, Jalisco and Querétaro stand against the official target of 38 % clean energy by 2030, what holds back progress and what each state can do.
+
+- The official target is for 38 % of the electricity generated to come from clean sources by 2030.
+- Today, 1 in every 5 units of all the energy used arrives as electricity.
+- The presentation compares the four states, identifies the obstacles (grid and investment) and proposes state actions.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Continuity of economic policy in the Bajío-Occidente, 1991–2026
+
+- Spanish title: Continuidad de la política económica en el Bajío-Occidente, 1991–2026
+- Type: Report · 10 pages
+- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · English
+- Link: https://bajio-occidente.com/documentos/#soc-063
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+The four states have kept the same industrial vocation for more than 30 years, even when the governor and the party change.
+
+- What is new in the four states is energy: between 2021 and 2026 each one created an agency, a ministry or an energy policy pillar.
+- Since March 2025, the power grid is planned in a binding federal cycle, published every year in May.
+- It compares this continuity with Plan México, the SDGs and long-term planning, and proposes five actions for state governments.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### German companies in the Bajío
+
+- Spanish title: Empresas alemanas en el Bajío
+- Type: Data product · government and chambers of commerce
+- Details: Bajío Ventures · BI-MAP · v1.1 · November 2026 Editions: Full edition · Spanish · Ausgabe · Deutsch · Summary · Spanish · Kurzfassung · Deutsch
+- Link: https://bajio-occidente.com/documentos/#soc-064
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Where their plants are, how many people they employ and where in Germany they are managed from.
+
+- 73 companies from 56 German groups have sites in the Bajío; 52 are in Querétaro or Guanajuato.
+- They report at least 33,980 direct jobs at 31 sites.
+- In Germany, 34 of the 56 groups are managed from Bavaria or Baden-Württemberg.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Economic cooperation with China from the Bajío-Occidente
+
+- Spanish title: Cooperación económica con China desde Bajío-Occidente
+- Type: Sector overview · 17 pages
+- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · 中文
+- Link: https://bajio-occidente.com/documentos/#soc-068
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Trade, investment and regulatory framework in Guanajuato, Aguascalientes, Jalisco and Querétaro.
+
+- China is Mexico's second-largest trading partner and a main source of inputs for manufacturing in the Bajío-Occidente.
+- The relationship is asymmetric: in 2025 Mexico imported about 13 dollars from China for every dollar it exported to China.
+- Informational document; it does not constitute legal, tax, customs or foreign trade advice.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Power system investment in the Bajío-Occidente, 2026–2050
+
+- Spanish title: Inversión del sistema eléctrico del Bajío-Occidente, 2026–2050
+- Type: Analysis · 7 pages
+- Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-072
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Generation, transmission, distribution and storage compared with the federal plan.
+
+- Electrifying the region at China's pace (40 % of final consumption by 2050) requires about USD 47 billion between 2026 and 2050, within a range of 37 to 57 billion (estimated).
+- That is about 2.5 times what the 2025-2030 federal plan would give the region if allocated by population.
+- The gap is in every segment: generation with batteries, transmission and distribution. Decision-support document; it is not financial or investment advice.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Electricity and water demand of the Economic Development Hubs for Well-being (Polos de Desarrollo Económico para el Bienestar)
+
+- Spanish title: Demanda eléctrica e hídrica de los Polos de Desarrollo Económico para el Bienestar
+- Type: Method and figures · 6 pages
+- Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-073
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Method and first figures for the Development Hubs of the Bajío-Occidente.
+
+- No Development Hub in the Bajío-Occidente has published its electricity or water demand.
+- Under the NMX-R-046-SCFI-2015 standard, the Celaya hub (52.4 ha) would need 8 to 13 MVA and 26 to 52 litres per second.
+- It is not a feasibility assessment and does not replace the studies of CFE, SENER or the water authority.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Japanese companies in the Bajío · Summary
+
+- Spanish title: Empresas japonesas en el Bajío · Resumen
+- Type: Data product · 7 pages
+- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · 日本語
+- Link: https://bajio-occidente.com/documentos/#soc-075
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+Where they are, which group they belong to and where in Japan they are managed from.
+
+- 92 companies from 81 Japanese groups, each with a primary source.
+- 62 are in Guanajuato or Aguascalientes.
+- It is a floor compared with public counts: headquarters were located for 33 groups (12 in Tokyo, 8 in Aichi).
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### How energy is used in the Bajío-Occidente · 2023
+
+- Spanish title: Cómo se usa la energía en el Bajío-Occidente · 2023
+- Type: Interactive data · web page
+- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-074
+- Full document: open at https://bajio-occidente.com/documentos/sankey/
+
+Interactive diagram by state: energy sources, sectors and origin of electricity.
+
+- About 825 PJ of final energy in 2023 in the four states; transport uses the largest share.
+- Electricity covers about 20 % and about 35 % comes from other states.
+- Guanajuato uses the official balance of the State Government.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com

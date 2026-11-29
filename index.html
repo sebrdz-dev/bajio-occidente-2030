@@ -279,6 +279,31 @@
   }
 }
   </script>
+  <!-- Datos estructurados: organización y sitio (para buscadores y asistentes de IA) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bajio-occidente.com/#bv",
+      "name": "Bajío Ventures",
+      "legalName": "Bajío Ventures, S.A.P.I. de C.V.",
+      "url": "https://bajioventures.com",
+      "email": "contact@bajioinvest.com",
+      "address": {"@type": "PostalAddress", "streetAddress": "Paseo de la Presa 97", "addressLocality": "Guanajuato", "addressRegion": "Gto.", "postalCode": "36094", "addressCountry": "MX"}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bajio-occidente.com/#sitio",
+      "name": "BAJÍO-OCCIDENTE 2030",
+      "url": "https://bajio-occidente.com/",
+      "inLanguage": ["es-MX", "en", "de", "ja"],
+      "publisher": {"@id": "https://bajio-occidente.com/#bv"}
+    }
+  ]
+}
+  </script>
   <!-- Vercel Web Analytics: visitas anónimas, sin cookies -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
