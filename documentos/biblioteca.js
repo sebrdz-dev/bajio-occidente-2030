@@ -60,6 +60,12 @@
 
   function open(btn) {
     current = { id: btn.getAttribute('data-doc'), title: btn.getAttribute('data-title'), button: btn };
+    var eds = [];
+    try { eds = JSON.parse(btn.getAttribute('data-ed') || '[]'); } catch (e) { eds = []; }
+    var sel = document.getElementById('g-ed');
+    sel.innerHTML = '';
+    eds.forEach(function (ed) { var o = document.createElement('option'); o.textContent = ed; o.value = ed; sel.appendChild(o); });
+    document.getElementById('g-ed-wrap').hidden = eds.length < 2;
     document.getElementById('gate-doc').textContent = current.title;
     var user = ready && firebase.auth().currentUser;
     if (user) { fillForm(user); show(stepForm); } else { show(stepIn); }
@@ -102,7 +108,7 @@
     var use = val('g-use');
     var news = document.getElementById('g-news').checked ? 'si' : 'no';
     // One string in `interest`, because the rule allows no new keys.
-    var interest = ['doc:' + current.id, 'uso:' + use, 'novedades:' + news,
+    var interest = ['doc:' + current.id, 'ed:' + val('g-ed'), 'uso:' + use, 'novedades:' + news,
       'terminos:' + TERMS_VERSION].join(' | ');
     var now = firebase.firestore.FieldValue.serverTimestamp();
     document.getElementById('g-save').disabled = true;
