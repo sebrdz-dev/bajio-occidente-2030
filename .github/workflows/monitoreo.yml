@@ -1,0 +1,96 @@
+# Monitoreo del sitio bajio-occidente.com (cada hora).
+# Revisa que las páginas clave respondan con su contenido esperado y que
+# Vercel Web Analytics esté activo (su script responde 200 solo si está
+# habilitado en el panel de Vercel). Si algo falla, abre o actualiza un
+# issue "Monitoreo: falla en el sitio"; cuando todo vuelve a estar bien, lo cierra.
+name: Monitoreo del sitio
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitoreo
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Revisar páginas
+        id: revisar
+        shell: bash
+        run: |
+          set -u
+          SITE="https://bajio-occidente.com"
+          # ruta | texto que debe aparecer (vacío = solo código 200)
+          CHECKS=(
+            "/|BAJÍO-OCCIDENTE 2030"
+            "/en/|BAJÍO-OCCIDENTE 2030"
+            "/de/|BAJÍO-OCCIDENTE 2030"
+            "/ja/|BAJÍO-OCCIDENTE 2030"
+            "/documentos/|data-doc=\"energia-red\""
+            "/en/documentos/|data-doc=\"energia-red\""
+            "/documentos/biblioteca.js|libraryRequests"
+            "/documentos/terminos/|CC BY-NC 4.0"
+            "/indicadores/|"
+            "/llms.txt|# BAJÍO-OCCIDENTE 2030"
+            "/robots.txt|Sitemap: https://bajio-occidente.com/sitemap.xml"
+            "/sitemap.xml|<urlset"
+            "/_vercel/insights/script.js|"
+          )
+          fails=""
+          report="| Ruta | Código | Resultado |\n|---|---|---|\n"
+          for c in "${CHECKS[@]}"; do
+            path="${c%%|*}"; want="${c#*|}"
+            body=$(mktemp)
+            code=$(curl -sS -L --max-time 30 -A "bajio-occidente-monitor/1.0" -o "$body" -w '%{http_code}' "$SITE$path" 2>&1 || true)
+            res="ok"
+            if [ "$code" != "200" ]; then res="código $code"
+            elif [ -n "$want" ] && ! grep -qF -- "$want" "$body"; then res="falta el texto esperado"
+            fi
+            if [ "$path" = "/_vercel/insights/script.js" ] && [ "$res" != "ok" ]; then
+              res="$res (¿Web Analytics desactivado en Vercel?)"
+            fi
+            report="$report| \`$path\` | $code | $res |\n"
+            [ "$res" != "ok" ] && fails="$fails $path"
+            rm -f "$body"
+          done
+          # Redirección corta de estudios (debe ser 307/308 hacia /documentos/).
+          loc=$(curl -sS -o /dev/null --max-time 30 -w '%{http_code} %{redirect_url}' "$SITE/estudios/energia" || true)
+          case "$loc" in 30[78]*documentos*) r="ok";; *) r="esperado 307/308 a /documentos/: $loc"; fails="$fails /estudios/energia";; esac
+          report="$report| \`/estudios/energia\` | ${loc%% *} | $r |\n"
+          printf "%b" "$report" >> "$GITHUB_STEP_SUMMARY"
+          printf "%b" "$report" > report.md
+          echo "fails=${fails# }" >> "$GITHUB_OUTPUT"
+
+      - name: Abrir, actualizar o cerrar el issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILS: ${{ steps.revisar.outputs.fails }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        shell: bash
+        run: |
+          set -u
+          TITLE="Monitoreo: falla en el sitio"
+          num=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq ".[] | select(.title==\"$TITLE\") | .number" | head -1)
+          if [ -n "$FAILS" ] || [ ! -f report.md ]; then
+            body="Falla detectada $(date -u +'%Y-%m-%d %H:%M UTC'): ${FAILS:-la revisión no terminó}
+
+          $(cat report.md 2>/dev/null)
+
+          Ejecución: $RUN_URL"
+            if [ -n "$num" ]; then gh api "repos/$GITHUB_REPOSITORY/issues/$num/comments" -f body="$body" >/dev/null
+            else gh api "repos/$GITHUB_REPOSITORY/issues" -f title="$TITLE" -f body="$body" >/dev/null; fi
+            exit 1
+          elif [ -n "$num" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$num/comments" -f body="Todo responde bien de nuevo ($(date -u +'%Y-%m-%d %H:%M UTC')). $RUN_URL" >/dev/null
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$num" -f state=closed >/dev/null
+          fi
