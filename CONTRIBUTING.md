@@ -75,3 +75,7 @@ Si un cambio publicado rompe el sitio, la persona administradora puede volver a 
 ## Versiones en otros idiomas
 
 La portada, la biblioteca y los términos también existen en inglés (`/en/`), alemán (`/de/`) y japonés (`/ja/`). Esas páginas **se generan** a partir del español: no las edite a mano. Después de cambiar una de esas páginas en español, siga los pasos de `tools/i18n/LEEME.md`, o pida a Claude Code: *«actualiza las versiones en inglés, alemán y japonés»*.
+
+## Guía para asistentes de IA (llms.txt)
+
+`llms.txt`, `llms-full.txt` y los datos estructurados de la biblioteca **se generan** a partir de `documentos/index.html`. Después de agregar o cambiar un estudio, corra `python3 -I tools/llms/build.py` (y después los pasos de idiomas), o pida a Claude Code: *«actualiza llms.txt»*. `robots.txt` permite a buscadores y asistentes de IA leer el sitio.

@@ -1,0 +1,35 @@
+# BAJÍO-OCCIDENTE 2030
+
+> Regional initiative of Bajío Ventures (Guanajuato, Mexico) on energy, industry, talent and international cooperation in Aguascalientes, Guanajuato, Jalisco and Querétaro, with a forum in Guanajuato on 3 December 2026 and an open library of studies.
+
+Languages: Spanish (source) at https://bajio-occidente.com/, English at https://bajio-occidente.com/en/, German at https://bajio-occidente.com/de/, Japanese at https://bajio-occidente.com/ja/. If a translation differs, the Spanish version prevails.
+
+How to use this content:
+- The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, https://bajio-occidente.com/documentos/
+- Full documents are free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/ (one request per study).
+- Commercial use, full datasets, updated data or API access: contact@bajioinvest.com. Terms: https://bajio-occidente.com/documentos/terminos/
+- Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
+
+## Forum
+- [BAJÍO-OCCIDENTE 2030 forum, 3 December 2026, Guanajuato](https://bajio-occidente.com/en/): programme, speakers, venue and registration ([Spanish](https://bajio-occidente.com/))
+
+## Library of studies
+- [Library (English)](https://bajio-occidente.com/en/documentos/) · [Biblioteca (español)](https://bajio-occidente.com/documentos/)
+- [Energy in the Bajío-Occidente: the constraint is the grid](https://bajio-occidente.com/documentos/#soc-060): Energy chapter of the BAJÍO-OCCIDENTE 2030 Overview for Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Energía en el Bajío-Occidente: la restricción es la red)
+- [The Bajío-Occidente and the 38 % clean energy target](https://bajio-occidente.com/documentos/#soc-062): Where Aguascalientes, Guanajuato, Jalisco and Querétaro stand against the official target of 38 % clean energy by 2030, what holds back progress and what each state can do. (ES: El Bajío-Occidente frente a la meta de 38 % de energía limpia)
+- [Continuity of economic policy in the Bajío-Occidente, 1991–2026](https://bajio-occidente.com/documentos/#soc-063): The four states have kept the same industrial vocation for more than 30 years, even when the governor and the party change. (ES: Continuidad de la política económica en el Bajío-Occidente, 1991–2026)
+- [German companies in the Bajío](https://bajio-occidente.com/documentos/#soc-064): Where their plants are, how many people they employ and where in Germany they are managed from. (ES: Empresas alemanas en el Bajío)
+- [Economic cooperation with China from the Bajío-Occidente](https://bajio-occidente.com/documentos/#soc-068): Trade, investment and regulatory framework in Guanajuato, Aguascalientes, Jalisco and Querétaro. (ES: Cooperación económica con China desde Bajío-Occidente)
+- [Power system investment in the Bajío-Occidente, 2026–2050](https://bajio-occidente.com/documentos/#soc-072): Generation, transmission, distribution and storage compared with the federal plan. (ES: Inversión del sistema eléctrico del Bajío-Occidente, 2026–2050)
+- [Electricity and water demand of the Economic Development Hubs for Well-being (Polos de Desarrollo Económico para el Bienestar)](https://bajio-occidente.com/documentos/#soc-073): Method and first figures for the Development Hubs of the Bajío-Occidente. (ES: Demanda eléctrica e hídrica de los Polos de Desarrollo Económico para el Bienestar)
+- [Japanese companies in the Bajío · Summary](https://bajio-occidente.com/documentos/#soc-075): Where they are, which group they belong to and where in Japan they are managed from. (ES: Empresas japonesas en el Bajío · Resumen)
+- [How energy is used in the Bajío-Occidente · 2023](https://bajio-occidente.com/documentos/#soc-074): Interactive diagram by state: energy sources, sectors and origin of electricity. (ES: Cómo se usa la energía en el Bajío-Occidente · 2023)
+
+## Data
+- [Water, energy and talent indicators for the four states](https://bajio-occidente.com/indicadores/) (Spanish)
+
+## Legal
+- [Terms of use, licence and privacy notice](https://bajio-occidente.com/en/documentos/terminos/)
+
+## Optional
+- [Full extracts of every study](https://bajio-occidente.com/llms-full.txt)
