@@ -169,5 +169,6 @@ Interactive diagram by state: energy sources, sectors and origin of electricity.
 - About 825 PJ of final energy in 2023 in the four states; transport uses the largest share.
 - Electricity covers about 20 % and about 35 % comes from other states.
 - Guanajuato uses the official balance of the State Government.
+- Households and businesses use about a quarter of the electricity; industry, 70 %.
 
 Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com

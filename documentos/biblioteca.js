@@ -263,6 +263,10 @@
     if (card) card.scrollIntoView({ block: 'center' });
     if (window.va) window.va('event', { name: 'biblioteca_enlace_corto', doc: btn.getAttribute('data-doc') });
     open(btn);
+    // Links from the licences page (?uso=comercial) preselect commercial use.
+    if (new URLSearchParams(window.location.search).get('uso') === 'comercial') {
+      document.getElementById('g-use').value = 'comercial';
+    }
   }
 
   document.querySelectorAll('.doc-btn').forEach(function (b) {
