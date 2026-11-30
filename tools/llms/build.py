@@ -110,7 +110,8 @@ print("documentos/index.html: JSON-LD updated")
 # requestable study, opening the request with commercial use preselected.
 items = "\n".join(
     f'<li><a href="../?solicitar={c["id"]}&amp;uso=comercial#{c["id"]}">{html.escape(c["title"])}</a> '
-    f'<span class="muted">· {html.escape(c["type"])}</span></li>'
+    f'<span class="muted">· {html.escape(c["type"])} · '
+    f'{"MXN 15,000" if "Producto de datos" in c["type"] else "MXN 7,500"} + IVA</span></li>'
     for c in es if c["requestable"])
 p = "documentos/licencias/index.html"
 h = open(p, encoding="utf-8").read()
