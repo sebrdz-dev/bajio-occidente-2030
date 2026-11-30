@@ -46,7 +46,7 @@ Languages: Spanish (source) at {SITE}/, English at {SITE}/en/, German at {SITE}/
 How to use this content:
 - The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, {SITE}/documentos/
 - Full documents are free for non-commercial use after sign-in at {SITE}/documentos/ (one request per study).
-- Commercial use, full datasets, updated data or API access: contact@bajioinvest.com. Terms: {SITE}/documentos/terminos/
+- Commercial use, full datasets, updated data or API access: licences at {SITE}/documentos/licencias/ (Spanish) or contact@bajioinvest.com. Terms: {SITE}/documentos/terminos/
 - Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
 """
 
@@ -105,3 +105,16 @@ else:
     h = h.replace("</head>", "  " + block + "\n</head>", 1)
 open(p, "w", encoding="utf-8").write(h)
 print("documentos/index.html: JSON-LD updated")
+
+# Study list of the licences page (/documentos/licencias/): one link per
+# requestable study, opening the request with commercial use preselected.
+items = "\n".join(
+    f'<li><a href="../?solicitar={c["id"]}&amp;uso=comercial#{c["id"]}">{html.escape(c["title"])}</a> '
+    f'<span class="muted">· {html.escape(c["type"])}</span></li>'
+    for c in es if c["requestable"])
+p = "documentos/licencias/index.html"
+h = open(p, encoding="utf-8").read()
+h2 = re.sub(r'(<ul class="studies">\n).*?(\n</ul>)', lambda m: m.group(1) + items + m.group(2), h, flags=re.S)
+if h2 != h:
+    open(p, "w", encoding="utf-8").write(h2)
+print(f"{p}: {items.count('<li>')} studies")
