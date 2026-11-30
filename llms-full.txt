@@ -7,7 +7,7 @@ Languages: Spanish (source) at https://bajio-occidente.com/, English at https://
 How to use this content:
 - The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, https://bajio-occidente.com/documentos/
 - Full documents are free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/ (one request per study).
-- Commercial use, full datasets, updated data or API access: contact@bajioinvest.com. Terms: https://bajio-occidente.com/documentos/terminos/
+- Commercial use, full datasets, updated data or API access: licences at https://bajio-occidente.com/documentos/licencias/ (Spanish) or contact@bajioinvest.com. Terms: https://bajio-occidente.com/documentos/terminos/
 - Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
 
 ## Studies (open extracts)
