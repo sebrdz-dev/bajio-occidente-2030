@@ -160,7 +160,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 
 - Spanish title: Cómo se usa la energía en el Bajío-Occidente · 2023
 - Type: Interactive data · web page
-- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
+- Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
 - Link: https://bajio-occidente.com/documentos/#soc-074
 - Full document: open at https://bajio-occidente.com/documentos/sankey/
 
