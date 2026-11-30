@@ -87,7 +87,22 @@ def build(lang: str) -> list[str]:
     return written
 
 
+def stamp_scripts() -> None:
+    """Add ?v=<content hash> to the library script tag, so browsers fetch
+    the new copy after each change (the translated pages copy the tag)."""
+    import hashlib, re
+    js = "documentos/biblioteca.js"
+    v = hashlib.sha256(open(js, "rb").read()).hexdigest()[:10]
+    page = "documentos/index.html"
+    h = open(page, encoding="utf-8").read()
+    h2 = re.sub(r'src="biblioteca\.js(\?v=[0-9a-f]+)?"', f'src="biblioteca.js?v={v}"', h)
+    if h2 != h:
+        open(page, "w", encoding="utf-8").write(h2)
+    print(f"{js}: v={v}")
+
+
 if __name__ == "__main__":
+    stamp_scripts()
     for lang in (sys.argv[1:] or LANGS):
         if not os.path.exists(f"tools/i18n/{lang}.json"):
             print(f"skip {lang}: no tools/i18n/{lang}.json"); continue

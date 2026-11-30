@@ -79,3 +79,7 @@ La portada, la biblioteca y los términos también existen en inglés (`/en/`), 
 ## Guía para asistentes de IA (llms.txt)
 
 `llms.txt`, `llms-full.txt` y los datos estructurados de la biblioteca **se generan** a partir de `documentos/index.html`. Después de agregar o cambiar un estudio, corra `python3 -I tools/llms/build.py` (y después los pasos de idiomas), o pida a Claude Code: *«actualiza llms.txt»*. `robots.txt` permite a buscadores y asistentes de IA leer el sitio.
+
+## Versión del script de la biblioteca
+
+`documentos/biblioteca.js` se carga con `?v=<huella>`, para que los navegadores bajen la copia nueva tras cada cambio. `python3 -I tools/i18n/build.py` actualiza esa huella sola. Después de cambiar `biblioteca.js`, corra ese paso antes de subir el cambio.
