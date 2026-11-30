@@ -23,6 +23,7 @@ How to use this content:
 - [Power system investment in the Bajío-Occidente, 2026–2050](https://bajio-occidente.com/documentos/#soc-072): Generation, transmission, distribution and storage compared with the federal plan. (ES: Inversión del sistema eléctrico del Bajío-Occidente, 2026–2050)
 - [Electricity and water demand of the Economic Development Hubs for Well-being (Polos de Desarrollo Económico para el Bienestar)](https://bajio-occidente.com/documentos/#soc-073): Method and first figures for the Development Hubs of the Bajío-Occidente. (ES: Demanda eléctrica e hídrica de los Polos de Desarrollo Económico para el Bienestar)
 - [Japanese companies in the Bajío · Summary](https://bajio-occidente.com/documentos/#soc-075): Where they are, which group they belong to and where in Japan they are managed from. (ES: Empresas japonesas en el Bajío · Resumen)
+- [A just energy transition for the Bajío-Occidente](https://bajio-occidente.com/documentos/#soc-078): How to turn the energy transition into investment, jobs and well-being for Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Una transición energética justa para el Bajío-Occidente)
 - [How energy is used in the Bajío-Occidente · 2023](https://bajio-occidente.com/documentos/#soc-074): Interactive diagram by state: energy sources, sectors and origin of electricity. (ES: Cómo se usa la energía en el Bajío-Occidente · 2023)
 
 ## Data
