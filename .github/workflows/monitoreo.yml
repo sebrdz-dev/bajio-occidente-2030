@@ -62,10 +62,18 @@ jobs:
             [ "$res" != "ok" ] && fails="$fails $path"
             rm -f "$body"
           done
-          # Redirección corta de estudios (debe ser 307/308 hacia /documentos/).
-          loc=$(curl -sS -o /dev/null --max-time 30 -w '%{http_code} %{redirect_url}' "$SITE/estudios/energia" || true)
-          case "$loc" in 30[78]*documentos*) r="ok";; *) r="esperado 307/308 a /documentos/: $loc"; fails="$fails /estudios/energia";; esac
-          report="$report| \`/estudios/energia\` | ${loc%% *} | $r |\n"
+          # Enlace corto de estudios: tras las redirecciones debe terminar en
+          # la biblioteca con el formulario del estudio.
+          fin=$(curl -sS -L -o /dev/null --max-time 30 -w '%{http_code} %{url_effective}' "$SITE/estudios/energia" || true)
+          case "$fin" in "200 "*"/documentos/?solicitar=energia-red"*) r="ok";; *) r="esperado 200 en /documentos/?solicitar=energia-red: $fin"; fails="$fails /estudios/energia";; esac
+          report="$report| \`/estudios/energia\` | ${fin%% *} | $r |\n"
+          # Dominio principal: bajio-occidente.com debe responder sin
+          # redirigir. Las etiquetas canonical, el sitemap, llms.txt, los QR y
+          # los correos usan esa dirección. Se corrige en Vercel > Settings >
+          # Domains (bajio-occidente.com como principal; www redirige a él).
+          dom=$(curl -sS -o /dev/null --max-time 30 -w '%{http_code} %{redirect_url}' "$SITE/" || true)
+          case "$dom" in "200 "*) r="ok";; *) r="redirige ($dom): en Vercel, bajio-occidente.com debe ser el dominio principal"; fails="$fails dominio-principal";; esac
+          report="$report| dominio principal | ${dom%% *} | $r |\n"
           printf "%b" "$report" >> "$GITHUB_STEP_SUMMARY"
           printf "%b" "$report" > report.md
           echo "fails=${fails# }" >> "$GITHUB_OUTPUT"
