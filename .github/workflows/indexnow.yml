@@ -1,0 +1,55 @@
+# Avisa a Bing (y a otros buscadores de IndexNow) de las páginas del sitio.
+# Bing alimenta la búsqueda de ChatGPT y Copilot. No necesita cuenta: la clave
+# pública está en la raíz del sitio (17e92213aba17727aca8f5f35e28479a.txt).
+# Corre después de cada cambio en main que toque páginas, sitemap o llms.txt,
+# y a mano desde Actions.
+name: Aviso IndexNow (Bing)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "sitemap.xml"
+      - "llms.txt"
+      - "llms-full.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Esperar el despliegue de Vercel
+        if: github.event_name == 'push'
+        run: sleep 90
+      - name: Enviar las URL del sitemap
+        shell: bash
+        run: |
+          set -euo pipefail
+          HOST="bajio-occidente.com"
+          KEY="17e92213aba17727aca8f5f35e28479a"
+          # La clave debe estar publicada; si no, IndexNow rechaza el aviso.
+          code=$(curl -sS -o /dev/null -w '%{http_code}' "https://$HOST/$KEY.txt")
+          [ "$code" = "200" ] || { echo "La clave no responde ($code) en https://$HOST/$KEY.txt"; exit 1; }
+          python3 - "$HOST" "$KEY" > body.json <<'PY'
+          import json, re, sys
+          host, key = sys.argv[1], sys.argv[2]
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read())
+          urls += [f"https://{host}/llms.txt", f"https://{host}/llms-full.txt"]
+          urls = sorted(set(u for u in urls if u.startswith(f"https://{host}/")))
+          print(json.dumps({"host": host, "key": key,
+                            "keyLocation": f"https://{host}/{key}.txt", "urlList": urls}))
+          PY
+          n=$(python3 -c "import json;print(len(json.load(open('body.json'))['urlList']))")
+          [ "$n" -gt 0 ] || { echo "Sin URL en el sitemap"; exit 1; }
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
+                 -H "Content-Type: application/json; charset=utf-8" --data @body.json)
+          echo "IndexNow respondió $code para $n URL"
+          cat resp.txt || true
+          echo "### IndexNow: $code · $n URL" >> "$GITHUB_STEP_SUMMARY"
+          case "$code" in 200|202) ;; *) exit 1;; esac
