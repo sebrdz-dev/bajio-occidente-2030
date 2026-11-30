@@ -39,6 +39,8 @@ jobs:
             "/en/documentos/|data-doc=\"energia-red\""
             "/documentos/biblioteca.js|libraryRequests"
             "/documentos/terminos/|CC BY-NC 4.0"
+            "/documentos/licencias/|MXN 55,000 + IVA al año"
+            "/aviso-de-privacidad/|AVISO DE PRIVACIDAD INTEGRAL"
             "/indicadores/|"
             "/llms.txt|# BAJÍO-OCCIDENTE 2030"
             "/robots.txt|Sitemap: https://bajio-occidente.com/sitemap.xml"

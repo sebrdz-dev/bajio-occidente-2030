@@ -31,7 +31,8 @@ How to use this content:
 - [Water, energy and talent indicators for the four states](https://bajio-occidente.com/indicadores/) (Spanish)
 
 ## Legal
-- [Terms of use, licence and privacy notice](https://bajio-occidente.com/en/documentos/terminos/)
+- [Terms of use, licence and privacy notice of the library](https://bajio-occidente.com/en/documentos/terminos/)
+- [Privacy notice of the forum and dinner, 2–3 December 2026 (Spanish)](https://bajio-occidente.com/aviso-de-privacidad/)
 
 ## Optional
 - [Full extracts of every study](https://bajio-occidente.com/llms-full.txt)
