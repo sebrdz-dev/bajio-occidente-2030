@@ -6,6 +6,11 @@
       "permanent": false
     },
     {
+      "source": "/aviso-de-privacidad",
+      "destination": "/aviso-de-privacidad/",
+      "permanent": true
+    },
+    {
       "source": "/estudios/energia",
       "destination": "/documentos/?solicitar=energia-red#energia-red",
       "permanent": false

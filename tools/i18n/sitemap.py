@@ -16,6 +16,7 @@ for path in PAGES.values():
     for l, p in versions:
         rows.append(f"  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{DATE}</lastmod>{alts}\n  </url>")
 rows.append(f"  <url>\n    <loc>{SITE}/indicadores/</loc>\n    <lastmod>2026-11-24</lastmod>\n  </url>")
+rows.append(f"  <url>\n    <loc>{SITE}/aviso-de-privacidad/</loc>\n    <lastmod>2026-11-30</lastmod>\n  </url>")
 xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
        + "\n".join(rows) + "\n</urlset>\n")

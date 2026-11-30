@@ -56,7 +56,7 @@ for c in es:
     e = en.get(c["id"], {})
     lines.append(f"- [{e.get('title') or c['title']}]({SITE}/documentos/#{c['anchor']}): {e.get('summary') or c['summary']} (ES: {c['title']})")
 lines += ["", "## Data", f"- [Water, energy and talent indicators for the four states]({SITE}/indicadores/) (Spanish)",
-          "", "## Legal", f"- [Terms of use, licence and privacy notice]({SITE}/en/documentos/terminos/)", "",
+          "", "## Legal", f"- [Terms of use, licence and privacy notice of the library]({SITE}/en/documentos/terminos/)", f"- [Privacy notice of the forum and dinner, 2–3 December 2026 (Spanish)]({SITE}/aviso-de-privacidad/)", "",
           "## Optional", f"- [Full extracts of every study]({SITE}/llms-full.txt)", ""]
 open("llms.txt", "w", encoding="utf-8").write("\n".join(lines))
 
