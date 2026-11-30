@@ -1,4 +1,4 @@
-# Monitoreo del sitio bajio-occidente.com (cada hora).
+# Monitoreo del sitio bajio-occidente.com (cada 6 horas).
 # Revisa que las páginas clave respondan con su contenido esperado y que
 # Vercel Web Analytics esté activo (su script responde 200 solo si está
 # habilitado en el panel de Vercel). Si algo falla, abre o actualiza un
@@ -7,7 +7,7 @@ name: Monitoreo del sitio
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
 
 permissions:
