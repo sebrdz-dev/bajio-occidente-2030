@@ -26,6 +26,7 @@ How to use this content:
 - [A just energy transition for the Bajío-Occidente](https://bajio-occidente.com/documentos/#soc-078): How to turn the energy transition into investment, jobs and well-being for Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Una transición energética justa para el Bajío-Occidente)
 - [Moving the automotive industry to electric mobility](https://bajio-occidente.com/documentos/#soc-079): What a government decides and how each decision links to energy in Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Llevar la industria automotriz a la electromovilidad)
 - [Who will work in the energy transition](https://bajio-occidente.com/documentos/#soc-082): Gender, migration and the future of work in energy in Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Quién trabajará en la transición energética)
+- [Lessons from Japan for the Bajío-Occidente](https://bajio-occidente.com/documentos/#soc-083): How a country with 16 % domestic energy secures its supply, and what a region that imports its gas can adapt. (ES: Lecciones de Japón para el Bajío-Occidente)
 - [How energy is used in the Bajío-Occidente · 2023](https://bajio-occidente.com/documentos/#soc-074): Interactive diagram by state: energy sources, sectors and origin of electricity. (ES: Cómo se usa la energía en el Bajío-Occidente · 2023)
 
 ## Data
