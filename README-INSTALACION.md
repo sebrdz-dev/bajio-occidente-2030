@@ -32,7 +32,7 @@ bajio-occidente-2030/
     └── flyer-oficial.png
 ```
 
-El diseño, los estilos y la interacción están integrados en `index.html`. No se necesitan Node.js, compilación, base de datos ni otras dependencias para servir este sitio. La tipografía carga desde Google Fonts cuando hay conexión a Internet; existen fuentes alternativas del sistema.
+El diseño, los estilos y la interacción están integrados en `index.html`. No se necesitan Node.js, compilación, base de datos ni otras dependencias para servir este sitio. La tipografía (DM Sans y Montserrat; en el diagrama, también Inter y Source Sans 3) se sirve desde `assets/fonts/` bajo licencia SIL OFL 1.1, sin solicitudes a Google. Las imágenes grandes tienen versiones reducidas (`-800`, `-600`, `-200`) para teléfonos.
 
 ## 3. Instalación en un hosting con cPanel / administrador de archivos / FTP
 
