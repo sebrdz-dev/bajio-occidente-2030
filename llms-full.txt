@@ -17,7 +17,7 @@ How to use this content:
 - Spanish title: Energía en el Bajío-Occidente: la restricción es la red
 - Type: Report · 10 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-060
+- Link: https://bajio-occidente.com/en/estudios/energia-red/ (Spanish: https://bajio-occidente.com/estudios/energia-red/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Energy chapter of the BAJÍO-OCCIDENTE 2030 Overview for Aguascalientes, Guanajuato, Jalisco and Querétaro.
@@ -33,7 +33,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: El Bajío-Occidente frente a la meta de 38 % de energía limpia
 - Type: Presentation · 13 slides · for government
 - Details: Bajío Ventures · BI-MAP and Intuition Energies · v1.7 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-062
+- Link: https://bajio-occidente.com/en/estudios/meta-energia-limpia/ (Spanish: https://bajio-occidente.com/estudios/meta-energia-limpia/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Where Aguascalientes, Guanajuato, Jalisco and Querétaro stand against the official target of 38 % clean energy by 2030, what holds back progress and what each state can do.
@@ -49,7 +49,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Continuidad de la política económica en el Bajío-Occidente, 1991–2026
 - Type: Report · 10 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · English
-- Link: https://bajio-occidente.com/documentos/#soc-063
+- Link: https://bajio-occidente.com/en/estudios/continuidad/ (Spanish: https://bajio-occidente.com/estudios/continuidad/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 The four states have kept the same industrial vocation for more than 30 years, even when the governor and the party change.
@@ -65,7 +65,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Empresas alemanas en el Bajío
 - Type: Data product · government and chambers of commerce
 - Details: Bajío Ventures · BI-MAP · v1.1 · November 2026 Editions: Full edition · Spanish · Ausgabe · Deutsch · Summary · Spanish · Kurzfassung · Deutsch
-- Link: https://bajio-occidente.com/documentos/#soc-064
+- Link: https://bajio-occidente.com/en/estudios/empresas-alemanas/ (Spanish: https://bajio-occidente.com/estudios/empresas-alemanas/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Where their plants are, how many people they employ and where in Germany they are managed from.
@@ -81,7 +81,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Cooperación económica con China desde Bajío-Occidente
 - Type: Sector overview · 17 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · 中文
-- Link: https://bajio-occidente.com/documentos/#soc-068
+- Link: https://bajio-occidente.com/en/estudios/cooperacion-china/ (Spanish: https://bajio-occidente.com/estudios/cooperacion-china/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Trade, investment and regulatory framework in Guanajuato, Aguascalientes, Jalisco and Querétaro.
@@ -97,7 +97,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Inversión del sistema eléctrico del Bajío-Occidente, 2026–2050
 - Type: Analysis · 7 pages
 - Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-072
+- Link: https://bajio-occidente.com/en/estudios/inversion-sistema/ (Spanish: https://bajio-occidente.com/estudios/inversion-sistema/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Generation, transmission, distribution and storage compared with the federal plan.
@@ -113,7 +113,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Demanda eléctrica e hídrica de los Polos de Desarrollo Económico para el Bienestar
 - Type: Method and figures · 6 pages
 - Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-073
+- Link: https://bajio-occidente.com/en/estudios/polos-demanda/ (Spanish: https://bajio-occidente.com/estudios/polos-demanda/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Method and first figures for the Development Hubs of the Bajío-Occidente.
@@ -129,7 +129,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Empresas japonesas en el Bajío · Resumen
 - Type: Data product · 7 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish · 日本語
-- Link: https://bajio-occidente.com/documentos/#soc-075
+- Link: https://bajio-occidente.com/en/estudios/empresas-japonesas/ (Spanish: https://bajio-occidente.com/estudios/empresas-japonesas/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Where they are, which group they belong to and where in Japan they are managed from.
@@ -145,7 +145,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Una transición energética justa para el Bajío-Occidente
 - Type: Position paper · 15 pages
 - Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-078
+- Link: https://bajio-occidente.com/en/estudios/transicion-justa/ (Spanish: https://bajio-occidente.com/estudios/transicion-justa/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 How to turn the energy transition into investment, jobs and well-being for Aguascalientes, Guanajuato, Jalisco and Querétaro.
@@ -161,7 +161,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Llevar la industria automotriz a la electromovilidad
 - Type: Technical note · 12 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-079
+- Link: https://bajio-occidente.com/en/estudios/electromovilidad/ (Spanish: https://bajio-occidente.com/estudios/electromovilidad/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 What a government decides and how each decision links to energy in Aguascalientes, Guanajuato, Jalisco and Querétaro.
@@ -177,7 +177,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Quién trabajará en la transición energética
 - Type: Technical note · 8 pages
 - Details: Bajío Ventures · BI-MAP · v1.0 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-082
+- Link: https://bajio-occidente.com/en/estudios/genero-migracion/ (Spanish: https://bajio-occidente.com/estudios/genero-migracion/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 Gender, migration and the future of work in energy in Aguascalientes, Guanajuato, Jalisco and Querétaro.
@@ -193,7 +193,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Lecciones de Japón para el Bajío-Occidente
 - Type: Technical note · 14 pages
 - Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-083
+- Link: https://bajio-occidente.com/en/estudios/lecciones-japon/ (Spanish: https://bajio-occidente.com/estudios/lecciones-japon/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 How a country with 16 % of its own energy secures its supply, and what a region that imports its gas can adapt.
@@ -210,7 +210,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Dónde se instalan las fábricas de baterías y los centros de datos de IA
 - Type: Technical note · 8 pages
 - Details: Bajío Ventures · BI-MAP · v1.0 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-084
+- Link: https://bajio-occidente.com/en/estudios/ubicacion-baterias-ia/ (Spanish: https://bajio-occidente.com/estudios/ubicacion-baterias-ia/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
 What decided where Tesla and xAI built in the US, and what it means for Aguascalientes, Guanajuato, Jalisco and Querétaro.
@@ -227,7 +227,7 @@ Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 - Spanish title: Cómo se usa la energía en el Bajío-Occidente · 2023
 - Type: Interactive data · web page
 - Details: Bajío Ventures · BI-MAP · v1.3 · November 2026 Editions: Spanish
-- Link: https://bajio-occidente.com/documentos/#soc-074
+- Link: https://bajio-occidente.com/en/estudios/uso-energia/ (Spanish: https://bajio-occidente.com/estudios/uso-energia/)
 - Full document: open at https://bajio-occidente.com/documentos/sankey/
 
 Interactive diagram by state: energy sources, sectors and origin of electricity.
