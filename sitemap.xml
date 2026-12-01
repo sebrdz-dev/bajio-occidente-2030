@@ -505,6 +505,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bajio-occidente.com/estudios/polos-demanda/"/>
   </url>
   <url>
+    <loc>https://bajio-occidente.com/estudios/territorio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://bajio-occidente.com/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bajio-occidente.com/en/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bajio-occidente.com/de/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bajio-occidente.com/ja/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bajio-occidente.com/estudios/territorio/"/>
+  </url>
+  <url>
+    <loc>https://bajio-occidente.com/en/estudios/territorio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://bajio-occidente.com/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bajio-occidente.com/en/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bajio-occidente.com/de/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bajio-occidente.com/ja/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bajio-occidente.com/estudios/territorio/"/>
+  </url>
+  <url>
+    <loc>https://bajio-occidente.com/de/estudios/territorio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://bajio-occidente.com/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bajio-occidente.com/en/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bajio-occidente.com/de/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bajio-occidente.com/ja/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bajio-occidente.com/estudios/territorio/"/>
+  </url>
+  <url>
+    <loc>https://bajio-occidente.com/ja/estudios/territorio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-MX" href="https://bajio-occidente.com/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bajio-occidente.com/en/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bajio-occidente.com/de/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bajio-occidente.com/ja/estudios/territorio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bajio-occidente.com/estudios/territorio/"/>
+  </url>
+  <url>
     <loc>https://bajio-occidente.com/estudios/transicion-justa/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://bajio-occidente.com/estudios/transicion-justa/"/>
