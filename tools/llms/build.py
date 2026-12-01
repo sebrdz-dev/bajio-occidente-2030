@@ -54,7 +54,7 @@ lines = [head, "## Forum", f"- [BAJÍO-OCCIDENTE 2030 forum, 3 December 2026, Gu
          "## Library of studies", f"- [Library (English)]({SITE}/en/documentos/) · [Biblioteca (español)]({SITE}/documentos/)"]
 for c in es:
     e = en.get(c["id"], {})
-    lines.append(f"- [{e.get('title') or c['title']}]({SITE}/documentos/#{c['anchor']}): {e.get('summary') or c['summary']} (ES: {c['title']})")
+    lines.append(f"- [{e.get('title') or c['title']}]({SITE}/en/estudios/{c['id']}/): {e.get('summary') or c['summary']} (ES: {c['title']})")
 lines += ["", "## Data", f"- [Water, energy and talent indicators for the four states]({SITE}/indicadores/) (Spanish)",
           "", "## Legal", f"- [Terms of use, licence and privacy notice of the library]({SITE}/en/documentos/terminos/)", f"- [Privacy notice of the forum and dinner, 2–3 December 2026 (Spanish)]({SITE}/aviso-de-privacidad/)", "",
           "## Optional", f"- [Full extracts of every study]({SITE}/llms-full.txt)", ""]
@@ -65,7 +65,7 @@ for c in es:
     e = en.get(c["id"], {})
     full += [f"### {e.get('title') or c['title']}", "",
              f"- Spanish title: {c['title']}", f"- Type: {e.get('type') or c['type']}",
-             f"- Details: {e.get('meta') or c['meta']}", f"- Link: {SITE}/documentos/#{c['anchor']}",
+             f"- Details: {e.get('meta') or c['meta']}", f"- Link: {SITE}/en/estudios/{c['id']}/ (Spanish: {SITE}/estudios/{c['id']}/)",
              f"- Full document: {'free for non-commercial use after sign-in at ' + SITE + '/documentos/' if c['requestable'] else 'open at ' + SITE + '/documentos/sankey/'}",
              "", e.get("summary") or c["summary"], ""]
     for x in (e.get("extract") or c["extract"]):
@@ -88,7 +88,7 @@ ld = {
     "mainEntity": {"@type": "ItemList", "numberOfItems": len(es), "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "item": {
             "@type": "Report", "name": c["title"], "description": c["summary"],
-            "url": f"{SITE}/documentos/#{c['anchor']}", "inLanguage": "es-MX",
+            "url": f"{SITE}/estudios/{c['id']}/", "inLanguage": "es-MX",
             "author": {"@type": "Organization", "name": "Bajío Ventures"},
             "license": "https://creativecommons.org/licenses/by-nc/4.0/",
             "isAccessibleForFree": True}}

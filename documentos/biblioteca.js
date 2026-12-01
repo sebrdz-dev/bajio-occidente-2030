@@ -269,6 +269,18 @@
     }
   }
 
+  // Each study has its own page (/estudios/<id>/, built by tools/estudios/build.py).
+  // The card title links to it, so visitors and search engines find that page.
+  var base = LANG === 'es' ? '/' : '/' + LANG + '/';
+  document.querySelectorAll('article.doc[id] > h3').forEach(function (h) {
+    if (h.querySelector('a')) return;
+    var a = document.createElement('a');
+    a.href = base + 'estudios/' + h.parentNode.id + '/';
+    a.style.textDecoration = 'none';
+    while (h.firstChild) a.appendChild(h.firstChild);
+    h.appendChild(a);
+  });
+
   document.querySelectorAll('.doc-btn').forEach(function (b) {
     b.addEventListener('click', function () { open(b); });
   });

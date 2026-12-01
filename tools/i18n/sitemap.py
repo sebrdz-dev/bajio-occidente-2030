@@ -15,6 +15,14 @@ for path in PAGES.values():
     alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path}"/>'
     for l, p in versions:
         rows.append(f"  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{DATE}</lastmod>{alts}\n  </url>")
+# One page per study (tools/estudios/build.py), in every language.
+for sid in sorted(d for d in os.listdir("estudios") if os.path.isdir(os.path.join("estudios", d))):
+    path = f"/estudios/{sid}/"
+    versions = [("es", path)] + [(l, f"/{l}{path}") for l in langs if os.path.exists(f"{l}{path}index.html")]
+    alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{codes[l]}" href="{SITE}{p}"/>' for l, p in versions)
+    alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{path}"/>'
+    for l, p in versions:
+        rows.append(f"  <url>\n    <loc>{SITE}{p}</loc>\n    <lastmod>{DATE}</lastmod>{alts}\n  </url>")
 rows.append(f"  <url>\n    <loc>{SITE}/indicadores/</loc>\n    <lastmod>2026-11-24</lastmod>\n  </url>")
 rows.append(f"  <url>\n    <loc>{SITE}/aviso-de-privacidad/</loc>\n    <lastmod>2026-11-30</lastmod>\n  </url>")
 rows.append(f"  <url>\n    <loc>{SITE}/documentos/licencias/</loc>\n    <lastmod>2026-11-30</lastmod>\n  </url>")
