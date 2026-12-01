@@ -28,6 +28,7 @@ How to use this content:
 - [Who will work in the energy transition](https://bajio-occidente.com/en/estudios/genero-migracion/): Gender, migration and the future of work in energy in Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Quién trabajará en la transición energética)
 - [Lessons from Japan for the Bajío-Occidente](https://bajio-occidente.com/en/estudios/lecciones-japon/): How a country with 16 % of its own energy secures its supply, and what a region that imports its gas can adapt. (ES: Lecciones de Japón para el Bajío-Occidente)
 - [Where battery factories and AI data centers locate](https://bajio-occidente.com/en/estudios/ubicacion-baterias-ia/): What decided where Tesla and xAI built in the US, and what it means for Aguascalientes, Guanajuato, Jalisco and Querétaro. (ES: Dónde se instalan las fábricas de baterías y los centros de datos de IA)
+- [Territory: how the four Bajío-Occidente states plan their land](https://bajio-occidente.com/en/estudios/territorio/): What the land-use plans of Guanajuato, Querétaro, Jalisco and Aguascalientes say, and what they mean for energy. (ES: Territorio: cómo ordenan su suelo los cuatro estados del Bajío-Occidente)
 - [How energy is used in the Bajío-Occidente · 2023](https://bajio-occidente.com/en/estudios/uso-energia/): Interactive diagram by state: energy sources, sectors and origin of electricity. (ES: Cómo se usa la energía en el Bajío-Occidente · 2023)
 
 ## Data
