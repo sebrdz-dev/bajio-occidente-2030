@@ -205,6 +205,23 @@ How a country with 16 % of its own energy secures its supply, and what a region 
 
 Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 
+### Where battery factories and AI data centers locate
+
+- Spanish title: Dónde se instalan las fábricas de baterías y los centros de datos de IA
+- Type: Technical note · 8 pages
+- Details: Bajío Ventures · BI-MAP · v1.0 · November 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/documentos/#soc-084
+- Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
+
+What decided where Tesla and xAI built in the US, and what it means for Aguascalientes, Guanajuato, Jalisco and Querétaro.
+
+- New battery and AI computing plants locate where firm power is available soon, not where incentives are largest.
+- Tesla went from construction to production in 16 months in Texas; xAI set up its first data center in 122 days in an empty Memphis factory.
+- Industrial electricity in California costs more than twice the US average.
+- For the Bajío-Occidente, what decides is the time to secure firm power, with clear rules for connection, storage and self-generation.
+
+Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
 ### How energy is used in the Bajío-Occidente · 2023
 
 - Spanish title: Cómo se usa la energía en el Bajío-Occidente · 2023
