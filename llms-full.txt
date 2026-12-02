@@ -6,7 +6,7 @@ Languages: Spanish (source) at https://bajio-occidente.com/, English at https://
 
 How to use this content:
 - The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, https://bajio-occidente.com/documentos/
-- Full documents are free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/ (one request per study).
+- Full documents are free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/ (one request per study), except studies marked "paid access only".
 - Commercial use, full datasets, updated data or API access: licences at https://bajio-occidente.com/documentos/licencias/ (Spanish) or contact@bajioinvest.com. Terms: https://bajio-occidente.com/documentos/terminos/
 - Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
 
@@ -238,6 +238,23 @@ What the land-use plans of Guanajuato, Querétaro, Jalisco and Aguascalientes sa
 - Land use does not hold energy back; what the plans lack is grid capacity by substation.
 
 Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
+
+### Data centres in the Bajío-Occidente: demand arrives before the grid
+
+- Spanish title: Centros de datos en el Bajío-Occidente: la demanda llega antes que la red
+- Type: Technical note · 11 pages
+- Details: Bajío Ventures · BI-MAP · v1.0 · December 2026 Editions: Spanish
+- Link: https://bajio-occidente.com/en/estudios/centros-datos/ (Spanish: https://bajio-occidente.com/estudios/centros-datos/)
+- Full document: paid access only (MXN 7,500 + VAT); request at https://bajio-occidente.com/documentos/licencias/
+
+What industry, CFE and the Federal Government say about data centres, and what the four states can do.
+
+- Querétaro holds about 72% of Mexico's data centre capacity; its electricity demand is already double its installed generation.
+- The limit is the grid at specific nodes, not national generation: of 21 pending transmission works in the four states, 17 have not started.
+- The Federal Government accepts data centres for the country's own artificial intelligence, with planning for energy, water and jobs.
+- The note proposes a «connection with conditions»: capacity at nodes with headroom in exchange for treated water, a paid-for grid, computing for domestic users and local talent.
+
+Licence: extract under CC BY-NC 4.0; full document under a paid licence: https://bajio-occidente.com/documentos/licencias/
 
 ### How energy is used in the Bajío-Occidente · 2023
 

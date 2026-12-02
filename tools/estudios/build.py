@@ -68,6 +68,7 @@ def cards(page: str) -> list[dict]:
             "button": text(first(r'<(?:button|a) class="doc-btn"[^>]*>(.*?)</(?:button|a)>', body)),
             "href": first(r'<a class="doc-btn" href="([^"]+)"', body),
             "requestable": 'data-doc="' in body,
+            "paid": 'class="badge pay"' in body,
         })
     return out
 
@@ -89,7 +90,7 @@ def page(lang: str, tpl: str, c: dict, ids: list[str]) -> str:
              "genre": text(c["type"]), "keywords": ", ".join(text(t) for t in re.findall(r'<span class="tag">(.*?)</span>', c["tags"])),
              "author": {"@type": "Organization", "name": "Bajío Ventures", "url": "https://bajioventures.com"},
              "publisher": {"@type": "Organization", "name": "Bajío Ventures", "url": "https://bajioventures.com"},
-             "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": True,
+             "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": not c["paid"],
              "isPartOf": {"@type": "CollectionPage", "url": SITE + lib}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "BAJÍO-OCCIDENTE 2030", "item": SITE + prefix(lang)},
