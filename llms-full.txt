@@ -16,7 +16,7 @@ How to use this content:
 
 - Spanish title: Energía en el Bajío-Occidente: la restricción es la red
 - Type: Report · 10 pages
-- Details: Bajío Ventures · BI-MAP · v1.2 · November 2026 Editions: Spanish
+- Details: Bajío Ventures · BI-MAP · v1.3 · December 2026 Editions: Spanish
 - Link: https://bajio-occidente.com/en/estudios/energia-red/ (Spanish: https://bajio-occidente.com/estudios/energia-red/)
 - Full document: free for non-commercial use after sign-in at https://bajio-occidente.com/documentos/
 
@@ -25,6 +25,7 @@ Energy chapter of the BAJÍO-OCCIDENTE 2030 Overview for Aguascalientes, Guanaju
 - The region has power generation; it lacks the grid to carry it to where industry is growing.
 - Public data point to the same thing in all four states: the transmission and distribution grid does not reach growing industrial areas in time.
 - The report supports this conclusion with six findings, each with its source.
+- December 2026 update: CFE put seven transmission projects in the region out to tender; none would enter operation before 2028.
 
 Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com
 
