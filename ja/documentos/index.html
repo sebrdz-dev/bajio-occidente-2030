@@ -67,7 +67,7 @@
     .ext-lic{font-size:12px;color:var(--muted);margin:0}
     .doc-meta{font-size:13px;color:var(--muted);margin-bottom:20px}
     .doc-foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
-    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)}
+    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)} .badge.pay{color:var(--navy);background:var(--gold);padding:3px 8px}
     .doc-btn{font:800 11px var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:#fff;padding:13px 16px;border:0;cursor:pointer}
     .doc-btn:hover{background:var(--blue)}
     .soon{scroll-margin-top:100px;margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
@@ -130,7 +130,7 @@
  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 15,
+  "numberOfItems": 16,
   "itemListElement": [
    {
     "@type": "ListItem",
@@ -375,6 +375,23 @@
     "position": 15,
     "item": {
      "@type": "Report",
+     "name": "Centros de datos en el Bajío-Occidente: la demanda llega antes que la red",
+     "description": "Qué dicen la industria, la CFE y el Gobierno Federal sobre los centros de datos, y qué pueden hacer los cuatro estados.",
+     "url": "https://bajio-occidente.com/estudios/centros-datos/",
+     "inLanguage": "es-MX",
+     "author": {
+      "@type": "Organization",
+      "name": "Bajío Ventures"
+     },
+     "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+     "isAccessibleForFree": false
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 16,
+    "item": {
+     "@type": "Report",
      "name": "Cómo se usa la energía en el Bajío-Occidente · 2023",
      "description": "Diagrama interactivo por estado: energéticos, sectores y origen de la electricidad.",
      "url": "https://bajio-occidente.com/estudios/uso-energia/",
@@ -547,6 +564,15 @@
 <p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · 2026年12月<br/>版：スペイン語</p>
 <div class="doc-foot"><span class="badge free">登録で無料 · メールで送付</span><button class="doc-btn" data-doc="territorio" data-ed='["スペイン語"]' data-ed-key='["es"]' data-title="テリトリー：バヒオ西部4州の土地利用計画">文書を請求 →</button></div>
 </article>
+<article class="doc" id="centros-datos"><span class="anc" id="soc-086"></span>
+<span class="doc-tag">テクニカルノート · 11ページ</span>
+<h3>バヒオ西部のデータセンター：需要は送電網より先に来る</h3>
+<p>業界、CFE、連邦政府はデータセンターについて何を言っているか。4州に何ができるか。</p>
+<div class="tags"><span class="tag">データセンター</span><span class="tag">送電網</span><span class="tag">水</span></div>
+<details class="ext"><summary>公開抜粋を読む</summary><ul><li>ケレタロ州はメキシコのデータセンター容量の約72%を占め、電力需要はすでに州内の設備容量の2倍です。</li><li>制約は国全体の発電ではなく、特定の変電所の送電網です。4州で未完了の送電工事21件のうち、17件は未着工です。</li><li>連邦政府は、国内の人工知能のためのデータセンターを、エネルギー・水・雇用の計画を条件に受け入れています。</li><li>本ノートは「条件付き接続」を提案します。余裕のある変電所の容量を、処理水の利用、送電網費用の負担、国内利用者向けの計算資源、地元人材の育成と引き換えに提供します。</li></ul><p class="ext-lic">抜粋は CC BY-NC 4.0 で公開 · 引用表記：Bajío Ventures (2026), <em>バヒオ西部のデータセンター</em>。</p></details>
+<p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · 2026年12月<br/>版：スペイン語</p>
+<div class="doc-foot"><span class="badge pay">有料 · MXN 7,500 + 付加価値税</span><button class="doc-btn" data-doc="centros-datos" data-ed='["スペイン語"]' data-ed-key='["es"]' data-title="バヒオ西部のデータセンター" data-uso="comercial">購入を申し込む →</button></div>
+</article>
 <article class="doc" id="uso-energia"><span class="anc" id="soc-074"></span>
 <span class="doc-tag">インタラクティブデータ · ウェブページ</span>
 <h3>Bajío-Occidente におけるエネルギーの使われ方 · 2023年</h3>
@@ -610,6 +636,6 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script src="/documentos/biblioteca.js?v=751412b148"></script>
+<script src="/documentos/biblioteca.js?v=53fd32d9be"></script>
 </body>
 </html>

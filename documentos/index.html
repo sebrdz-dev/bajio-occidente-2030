@@ -66,7 +66,7 @@
     .ext-lic{font-size:12px;color:var(--muted);margin:0}
     .doc-meta{font-size:13px;color:var(--muted);margin-bottom:20px}
     .doc-foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
-    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)}
+    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)} .badge.pay{color:var(--navy);background:var(--gold);padding:3px 8px}
     .doc-btn{font:800 11px var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:#fff;padding:13px 16px;border:0;cursor:pointer}
     .doc-btn:hover{background:var(--blue)}
     .soon{scroll-margin-top:100px;margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
@@ -129,7 +129,7 @@
  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 15,
+  "numberOfItems": 16,
   "itemListElement": [
    {
     "@type": "ListItem",
@@ -374,6 +374,23 @@
     "position": 15,
     "item": {
      "@type": "Report",
+     "name": "Centros de datos en el Bajío-Occidente: la demanda llega antes que la red",
+     "description": "Qué dicen la industria, la CFE y el Gobierno Federal sobre los centros de datos, y qué pueden hacer los cuatro estados.",
+     "url": "https://bajio-occidente.com/estudios/centros-datos/",
+     "inLanguage": "es-MX",
+     "author": {
+      "@type": "Organization",
+      "name": "Bajío Ventures"
+     },
+     "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+     "isAccessibleForFree": false
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 16,
+    "item": {
+     "@type": "Report",
      "name": "Cómo se usa la energía en el Bajío-Occidente · 2023",
      "description": "Diagrama interactivo por estado: energéticos, sectores y origen de la electricidad.",
      "url": "https://bajio-occidente.com/estudios/uso-energia/",
@@ -546,6 +563,15 @@
         <p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · diciembre de 2026<br>Ediciones: Español</p>
         <div class="doc-foot"><span class="badge free">Gratis con registro · se envía por correo</span><button class="doc-btn" data-doc="territorio" data-ed-key='["es"]' data-title="Territorio: cómo ordenan su suelo los cuatro estados del Bajío-Occidente" data-ed="[&quot;Español&quot;]">Solicitar documento →</button></div>
       </article>
+      <article class="doc" id="centros-datos"><span id="soc-086" class="anc"></span>
+        <span class="doc-tag">Nota técnica · 11 páginas</span>
+        <h3>Centros de datos en el Bajío-Occidente: la demanda llega antes que la red</h3>
+        <p>Qué dicen la industria, la CFE y el Gobierno Federal sobre los centros de datos, y qué pueden hacer los cuatro estados.</p>
+        <div class="tags"><span class="tag">Centros de datos</span><span class="tag">Red eléctrica</span><span class="tag">Agua</span></div>
+        <details class="ext"><summary>Leer extracto abierto</summary><ul><li>Querétaro concentra cerca de 72 % de la capacidad de centros de datos del país; su demanda eléctrica ya duplica su generación instalada.</li><li>El límite es la red en nodos concretos, no la generación nacional: de 21 obras de transmisión pendientes en los cuatro estados, 17 no han empezado.</li><li>El Gobierno Federal acepta centros de datos para la inteligencia artificial del país, con planeación de energía, agua y empleo.</li><li>La nota propone una «conexión con condiciones»: capacidad en nodos con margen a cambio de agua tratada, red pagada, cómputo para usuarios del país y talento local.</li></ul><p class="ext-lic">Extracto bajo CC BY-NC 4.0 · Cite: Bajío Ventures (2026), <em>Centros de datos en el Bajío-Occidente</em>.</p></details>
+        <p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · diciembre de 2026<br>Ediciones: Español</p>
+        <div class="doc-foot"><span class="badge pay">Acceso de pago · MXN 7,500 + IVA</span><button class="doc-btn" data-doc="centros-datos" data-uso="comercial" data-ed-key='["es"]' data-title="Centros de datos en el Bajío-Occidente" data-ed="[&quot;Español&quot;]">Solicitar compra →</button></div>
+      </article>
       <article class="doc" id="uso-energia"><span id="soc-074" class="anc"></span>
         <span class="doc-tag">Datos interactivos · página web</span>
         <h3>Cómo se usa la energía en el Bajío-Occidente · 2023</h3>
@@ -609,6 +635,6 @@
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-  <script src="biblioteca.js?v=751412b148"></script>
+  <script src="biblioteca.js?v=53fd32d9be"></script>
 </body>
 </html>

@@ -110,6 +110,8 @@
     if (T.edPick) { for (var i = 0; i < eds.length; i++) { if (eds[i].indexOf(T.edPick) !== -1) { sel.selectedIndex = i; break; } } }
     document.getElementById('g-ed-wrap').hidden = eds.length < 2;
     document.getElementById('gate-doc').textContent = current.title;
+    // Paid-only studies (data-uso="comercial") open with commercial use selected.
+    if (btn.getAttribute('data-uso') === 'comercial') document.getElementById('g-use').value = 'comercial';
     var user = ready && firebase.auth().currentUser;
     if (user) { fillForm(user); show(stepForm); } else { show(stepIn); }
     gate.classList.add('open');

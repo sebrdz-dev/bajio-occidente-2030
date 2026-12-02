@@ -30,6 +30,8 @@ def cards(path: str) -> list[dict]:
             "extract": [text(x) for x in re.findall(r"<li>(.*?)</li>", body, re.S)],
             "meta": first(r'<p class="doc-meta">(.*?)</p>'),
             "requestable": bool(re.search(r'data-doc="', body)),
+            # Paid-only studies carry <span class="badge pay">: no free copy.
+            "paid": 'class="badge pay"' in body,
         })
     return out
 
@@ -45,7 +47,7 @@ Languages: Spanish (source) at {SITE}/, English at {SITE}/en/, German at {SITE}/
 
 How to use this content:
 - The extracts on this site are open under CC BY-NC 4.0. Cite as: Bajío Ventures (2026), *title*, version, {SITE}/documentos/
-- Full documents are free for non-commercial use after sign-in at {SITE}/documentos/ (one request per study).
+- Full documents are free for non-commercial use after sign-in at {SITE}/documentos/ (one request per study), except studies marked "paid access only".
 - Commercial use, full datasets, updated data or API access: licences at {SITE}/documentos/licencias/ (Spanish) or contact@bajioinvest.com. Terms: {SITE}/documentos/terminos/
 - Every figure in the studies states its source and status (confirmed, reported, estimated, missing). Missing is not zero. Not investment advice.
 """
@@ -66,11 +68,11 @@ for c in es:
     full += [f"### {e.get('title') or c['title']}", "",
              f"- Spanish title: {c['title']}", f"- Type: {e.get('type') or c['type']}",
              f"- Details: {e.get('meta') or c['meta']}", f"- Link: {SITE}/en/estudios/{c['id']}/ (Spanish: {SITE}/estudios/{c['id']}/)",
-             f"- Full document: {'free for non-commercial use after sign-in at ' + SITE + '/documentos/' if c['requestable'] else 'open at ' + SITE + '/documentos/sankey/'}",
+             f"- Full document: {('paid access only (MXN 7,500 + VAT); request at ' + SITE + '/documentos/licencias/') if c['paid'] else ('free for non-commercial use after sign-in at ' + SITE + '/documentos/') if c['requestable'] else ('open at ' + SITE + '/documentos/sankey/')}",
              "", e.get("summary") or c["summary"], ""]
     for x in (e.get("extract") or c["extract"]):
         full.append(f"- {x}")
-    full += ["", "Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com", ""]
+    full += ["", ("Licence: extract under CC BY-NC 4.0; full document under a paid licence: " + SITE + "/documentos/licencias/") if c["paid"] else "Licence: CC BY-NC 4.0. Commercial use: contact@bajioinvest.com", ""]
 open("llms-full.txt", "w", encoding="utf-8").write("\n".join(full))
 print(f"llms.txt and llms-full.txt: {len(es)} studies")
 
@@ -91,7 +93,7 @@ ld = {
             "url": f"{SITE}/estudios/{c['id']}/", "inLanguage": "es-MX",
             "author": {"@type": "Organization", "name": "Bajío Ventures"},
             "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-            "isAccessibleForFree": True}}
+            "isAccessibleForFree": not c["paid"]}}
         for i, c in enumerate(es)]},
 }
 block = ("<!-- ld:biblioteca (generado por tools/llms/build.py; no editar) -->\n"

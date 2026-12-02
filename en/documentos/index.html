@@ -67,7 +67,7 @@
     .ext-lic{font-size:12px;color:var(--muted);margin:0}
     .doc-meta{font-size:13px;color:var(--muted);margin-bottom:20px}
     .doc-foot{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:18px}
-    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)}
+    .badge{font-size:12.5px;font-weight:700} .badge.free{color:var(--ok)} .badge.pay{color:var(--navy);background:var(--gold);padding:3px 8px}
     .doc-btn{font:800 11px var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--navy);color:#fff;padding:13px 16px;border:0;cursor:pointer}
     .doc-btn:hover{background:var(--blue)}
     .soon{scroll-margin-top:100px;margin-top:44px;border-top:1px solid var(--line);padding-top:28px}
@@ -130,7 +130,7 @@
  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "mainEntity": {
   "@type": "ItemList",
-  "numberOfItems": 15,
+  "numberOfItems": 16,
   "itemListElement": [
    {
     "@type": "ListItem",
@@ -375,6 +375,23 @@
     "position": 15,
     "item": {
      "@type": "Report",
+     "name": "Centros de datos en el Bajío-Occidente: la demanda llega antes que la red",
+     "description": "Qué dicen la industria, la CFE y el Gobierno Federal sobre los centros de datos, y qué pueden hacer los cuatro estados.",
+     "url": "https://bajio-occidente.com/estudios/centros-datos/",
+     "inLanguage": "es-MX",
+     "author": {
+      "@type": "Organization",
+      "name": "Bajío Ventures"
+     },
+     "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+     "isAccessibleForFree": false
+    }
+   },
+   {
+    "@type": "ListItem",
+    "position": 16,
+    "item": {
+     "@type": "Report",
      "name": "Cómo se usa la energía en el Bajío-Occidente · 2023",
      "description": "Diagrama interactivo por estado: energéticos, sectores y origen de la electricidad.",
      "url": "https://bajio-occidente.com/estudios/uso-energia/",
@@ -547,6 +564,15 @@
 <p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · December 2026<br/>Editions: Spanish</p>
 <div class="doc-foot"><span class="badge free">Free with registration · sent by email</span><button class="doc-btn" data-doc="territorio" data-ed='["Spanish"]' data-ed-key='["es"]' data-title="Territory: how the four Bajío-Occidente states plan their land">Request document →</button></div>
 </article>
+<article class="doc" id="centros-datos"><span class="anc" id="soc-086"></span>
+<span class="doc-tag">Technical note · 11 pages</span>
+<h3>Data centres in the Bajío-Occidente: demand arrives before the grid</h3>
+<p>What industry, CFE and the Federal Government say about data centres, and what the four states can do.</p>
+<div class="tags"><span class="tag">Data centres</span><span class="tag">Power grid</span><span class="tag">Water</span></div>
+<details class="ext"><summary>Read open extract</summary><ul><li>Querétaro holds about 72% of Mexico's data centre capacity; its electricity demand is already double its installed generation.</li><li>The limit is the grid at specific nodes, not national generation: of 21 pending transmission works in the four states, 17 have not started.</li><li>The Federal Government accepts data centres for the country's own artificial intelligence, with planning for energy, water and jobs.</li><li>The note proposes a «connection with conditions»: capacity at nodes with headroom in exchange for treated water, a paid-for grid, computing for domestic users and local talent.</li></ul><p class="ext-lic">Extract under CC BY-NC 4.0 · Cite: Bajío Ventures (2026), <em>Data centres in the Bajío-Occidente</em>.</p></details>
+<p class="doc-meta">Bajío Ventures · BI-MAP · v1.0 · December 2026<br/>Editions: Spanish</p>
+<div class="doc-foot"><span class="badge pay">Paid access · MXN 7,500 + VAT</span><button class="doc-btn" data-doc="centros-datos" data-ed='["Spanish"]' data-ed-key='["es"]' data-title="Data centres in the Bajío-Occidente" data-uso="comercial">Request purchase →</button></div>
+</article>
 <article class="doc" id="uso-energia"><span class="anc" id="soc-074"></span>
 <span class="doc-tag">Interactive data · web page</span>
 <h3>How energy is used in the Bajío-Occidente · 2023</h3>
@@ -610,6 +636,6 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script src="/documentos/biblioteca.js?v=751412b148"></script>
+<script src="/documentos/biblioteca.js?v=53fd32d9be"></script>
 </body>
 </html>
