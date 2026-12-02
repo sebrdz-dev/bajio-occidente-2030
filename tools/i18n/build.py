@@ -65,6 +65,13 @@ def build(lang: str) -> list[str]:
             for a in ("href", "src", "action"):
                 if el.has_attr(a) and not (el.name == "link" and el.get("rel") == ["alternate"]):
                     el[a] = map_url(el[a], page_path, lang)
+            # srcset holds several "URL width" pairs: map each URL the same way,
+            # or the translated pages ask for /en/assets/... and get 404.
+            for a in ("srcset", "imagesrcset"):
+                if el.has_attr(a):
+                    el[a] = ", ".join(
+                        " ".join([map_url(p.split()[0], page_path, lang)] + p.split()[1:])
+                        for p in el[a].split(",") if p.strip())
             if el.name == "meta" and el.get("property") in ("og:url", "og:image"):
                 el["content"] = map_url(el["content"], page_path, lang)
         for sw in soup.select(".lang-switch a"):
